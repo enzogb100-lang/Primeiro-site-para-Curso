@@ -1,0 +1,17 @@
+{
+  "name": "massa-page",
+  "version": "1.0.0",
+  "description": "Site teste focado em massas e pizzas",
+  "main": "index.js",
+  "scripts": {
+    "start": "live-server",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Noam Henrique",
+  "license": "ISC",
+  "dependencies": {
+    "live": "^0.1.25-beta.0",
+    "live-server": "^1.2.2",
+    "server": "^1.0.42"
+  }
+}
